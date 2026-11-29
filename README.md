@@ -1,6 +1,6 @@
 # Skooda Mobile
 
-Aktuelle Version: **v0.56.0** (VersionCode: 179)
+Aktuelle Version: **v0.57.0** (VersionCode: 180)
 
 Android-App für Systemwerte, Messtechnik und Netzwerkarbeit: Tauri 2 mit
 Rust-Kern, nativer Kotlin-Brücke und einem modularen Frontend ohne Framework.
@@ -35,6 +35,8 @@ lokal; veröffentlicht werden nur die fertigen Pakete.
     Bit-Schaltern, Einheiten, Funktionsplotter.
   - Schulmathematik: von schriftlichem Rechnen bis Analysis, jeweils mit
     Rechenweg.
+  - Sensorik: Magnetfeld, Luftdruck, Licht und Bewegung über die Sensoren des
+    Geräts; Bildschirmaufnahme mit Ton, Start, Stopp und Teilen.
   - Elektrik: fünf Bereiche mit je einer Rechenart-Auswahl statt einzelner
     Karten. Grundlagen, Wechselstrom, Bauteile, Leiter-Labor sowie Energie und
     Wärme mit kWh, Stromkosten, Zähler, Stromwärme, Wasser und Akkumulator.
@@ -60,9 +62,10 @@ lokal; veröffentlicht werden nur die fertigen Pakete.
   Kleinanzeigen. Alle Quellen in einer Liste nach Preis sortiert, mit Bild,
   Quelle und günstigstem Treffer obenauf; Preisfilter und Schnellfilter,
   Ansicht nach Quelle umschaltbar, Angebotsvergleich je Produkt mit Shop,
-  Versand und Gesamtpreis. Treffer ohne den Suchbegriff im Titel werden
-  ausgeblendet (etwa „PC-Konfigurator“ bei einer Suche nach einer Grafikkarte),
-  umschaltbar. Artikel lassen sich merken; die Merkliste zeigt den Preis vom
+  Versand und Gesamtpreis. Treffer ohne den Suchbegriff in Titel oder
+  Kurzbeschreibung werden ausgeblendet (etwa „PC-Konfigurator“ bei einer Suche
+  nach einer Grafikkarte), umschaltbar. Suchverlauf, zusammengefasste Produkte
+  über Quellen und Preisalarm für gemerkte Artikel. Artikel lassen sich merken; die Merkliste zeigt den Preis vom
   Merken und die Änderung beim nächsten Treffer.
 - **Musik:** lokale Dateien, Warteschlange, Playlists, Favoriten,
   Equalizer, Sleep-Timer.
