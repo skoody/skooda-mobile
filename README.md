@@ -1,6 +1,6 @@
 # Skooda Mobile
 
-Aktuelle Version: **v0.57.0** (VersionCode: 180)
+Aktuelle Version: **v0.58.0** (VersionCode: 181)
 
 Android-App für Systemwerte, Messtechnik und Netzwerkarbeit: Tauri 2 mit
 Rust-Kern, nativer Kotlin-Brücke und einem modularen Frontend ohne Framework.
@@ -37,7 +37,9 @@ lokal; veröffentlicht werden nur die fertigen Pakete.
     Rechenweg.
   - Sensorik: Magnetfeld, Luftdruck, Licht und Bewegung über die Sensoren des
     Geräts; Bildschirmaufnahme mit Ton, Start, Stopp und Teilen.
-  - Elektrik: fünf Bereiche mit je einer Rechenart-Auswahl statt einzelner
+  - Elektrik: „Alles eingeben“ rechnet aus den bekannten Werten den Rest von
+    selbst (U, I, R, P sowie Reihe, Parallel und gemischt mit allen Teilströmen
+    und Teilspannungen); fünf Bereiche mit je einer Rechenart-Auswahl.
     Karten. Grundlagen, Wechselstrom, Bauteile, Leiter-Labor sowie Energie und
     Wärme mit kWh, Stromkosten, Zähler, Stromwärme, Wasser und Akkumulator.
   - Netzwerk: Subnetz-Scanner, Diagnose, WLAN-Spektrum, TLS-Audit,
