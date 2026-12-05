@@ -1,6 +1,6 @@
 # Skooda Mobile
 
-Aktuelle Version: **v0.63.0** (VersionCode: 186)
+Aktuelle Version: **v0.64.0** (VersionCode: 187)
 
 Android-App für Systemwerte, Messtechnik und Netzwerkarbeit: Tauri 2 mit
 Rust-Kern, nativer Kotlin-Brücke und einem modularen Frontend ohne Framework.
@@ -72,10 +72,12 @@ lokal; veröffentlicht werden nur die fertigen Pakete.
   nach einer Grafikkarte), umschaltbar. Suchverlauf, zusammengefasste Produkte
   über Quellen und Preisalarm für gemerkte Artikel. Artikel lassen sich merken; die Merkliste zeigt den Preis vom
   Merken und die Änderung beim nächsten Treffer.
+- **Werkzeuge:** Suchfeld über Bereiche und Werkzeuge; Elektrik führt die letzten
+  zehn Rechnungen und teilt Ergebnisse; die Karte prüft Offline-Pakete.
 - **Musik:** lokale Dateien, Warteschlange, Playlists, Favoriten,
   Equalizer, Sleep-Timer, Kennzeichen für verlustfreie Dateien (FLAC, WAV,
   AIFF …), Listenübernahme aus eingefügten Titellisten mit Abgleich gegen die
-  eigene Bibliothek.
+  eigene Bibliothek, Ordnerauswahl und Überblenden zwischen Titeln.
 - **Chat:** Ende-zu-Ende-verschlüsselt, Safety Numbers, verschlüsseltes
   Backup, Bilder ohne Metadaten.
 - **Updates:** Prüfung gegen GitHub, passende APK je Prozessor, Änderungen der
